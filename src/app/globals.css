@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+/*
+ * Ellebarre design tokens: the only place colours, fonts, sizes, radii and breakpoints are defined.
+ * Direction (client reference): a warm, editorial boutique-studio look. Baby pink as the main colour,
+ * white/cream backgrounds, deep brown text and small brown accents (PRD).
+ */
+@theme {
+  /* Backgrounds. */
+  --color-paper: #ffffff;
+  --color-cream: #fcf8f7;
+
+  /* Baby pink. 100 to 300 are surfaces and tints; 400 is for small details. */
+  --color-blush-50: #faf2f3;
+  --color-blush-100: #f9ecee;
+  --color-blush-200: #f3d5d8;
+  --color-blush-300: #e9c1c6;
+  --color-blush-400: #d99aa3;
+
+  /* Brown: text and accents. 900 is the main text colour; 500 is the italic accent in headings. */
+  --color-cocoa-300: #c9a9a4;
+  --color-cocoa-500: #9a5f58;
+  --color-cocoa-600: #7d4a44;
+  --color-cocoa-700: #5c362f;
+  --color-cocoa-900: #2c1814;
+
+  --color-ink: #2c1814;
+  --color-muted: #6e5853;
+  --color-line: #eed8da;
+
+  /* Type scale (fluid). Headings use the serif; everything else the sans. */
+  --text-display: clamp(2.75rem, 1.6rem + 4.6vw, 5.5rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.02em;
+  --text-heading: clamp(2.125rem, 1.5rem + 2.4vw, 3.5rem);
+  --text-heading--line-height: 1.08;
+  --text-heading--letter-spacing: -0.015em;
+  --text-subheading: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
+  --text-subheading--line-height: 1.2;
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-lead--line-height: 1.7;
+  --text-eyebrow: 0.6875rem;
+  --text-eyebrow--line-height: 1.2;
+  --text-eyebrow--letter-spacing: 0.22em;
+
+  /* Spacing. */
+  --spacing-section: clamp(4.5rem, 3rem + 5vw, 8rem);
+  --spacing-gutter: clamp(1.25rem, 0.5rem + 3vw, 3.5rem);
+  --spacing-header: 4.5rem;
+
+  /* Shapes. */
+  --radius-card: 0.25rem;
+  --radius-control: 999px;
+  --radius-photo: 1.75rem;
+  --shadow-soft: 0 30px 60px -35px rgb(44 24 20 / 0.35);
+
+  /* Widths. */
+  --container-site: 84rem;
+  --container-prose: 40rem;
+
+  /* Breakpoints: sm large phone, md tablet, lg desktop, xl/2xl wide desktop. */
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+}
+
+/*
+ * Two typefaces, used the same way everywhere: Playfair Display for headings (italic for the accent word),
+ * Inter for all other text. Self-hosted by next/font; change them in app/layout.tsx.
+ */
+@theme inline {
+  --font-display: var(--font-playfair), Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: calc(var(--spacing-header) + 1rem);
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    color: var(--color-cocoa-900);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-cocoa-600);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-blush-200);
+    color: var(--color-cocoa-900);
+  }
+}
