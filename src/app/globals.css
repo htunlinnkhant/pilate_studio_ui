@@ -10,12 +10,12 @@
   --color-paper: #ffffff;
   --color-cream: #fcf8f7;
 
-  /* Baby pink. 100 to 300 are surfaces and tints; 400 is for small details. */
-  --color-blush-50: #faf2f3;
-  --color-blush-100: #f9ecee;
-  --color-blush-200: #f3d5d8;
-  --color-blush-300: #e9c1c6;
-  --color-blush-400: #d99aa3;
+  /* Baby pink, built around the brand pink #ffc1c2 (300). 50 to 200 are lighter tints for surfaces; 400 is a deeper tone for small details. */
+  --color-blush-50: #fff6f6;
+  --color-blush-100: #ffecec;
+  --color-blush-200: #ffdcdc;
+  --color-blush-300: #ffc1c2;
+  --color-blush-400: #f59a9d;
 
   /* Brown: text and accents. 900 is the main text colour; 500 is the italic accent in headings. */
   --color-cocoa-300: #c9a9a4;
@@ -26,7 +26,7 @@
 
   --color-ink: #2c1814;
   --color-muted: #6e5853;
-  --color-line: #eed8da;
+  --color-line: #f6dddd;
 
   /* Type scale (fluid). Headings use the serif; everything else the sans. */
   --text-display: clamp(2.75rem, 1.6rem + 4.6vw, 5.5rem);
