@@ -13,7 +13,7 @@ import { Photo } from '../ui/photo';
  */
 export function Hero() {
   return (
-    <section aria-labelledby="hero-title" className="overflow-hidden bg-cream">
+    <section aria-labelledby="hero-title" className="overflow-hidden bg-blush-300">
       <Container className="grid items-center gap-14 pt-14 pb-20 md:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-24">
         <div className="lg:col-span-6">
           <Eyebrow>Pilates studio</Eyebrow>
@@ -34,7 +34,7 @@ export function Hero() {
         </div>
 
         <div className="relative mx-auto w-full max-w-md lg:col-span-5 lg:col-start-8 lg:max-w-none">
-          <div aria-hidden="true" className="absolute -top-8 -right-8 size-40 rounded-full bg-blush-200 sm:size-48" />
+          <div aria-hidden="true" className="absolute -top-8 -right-8 size-40 rounded-full bg-paper/60 sm:size-48" />
           <div className="relative rounded-t-[12rem] rounded-b-photo bg-paper p-2.5 shadow-soft">
             <Photo image={images.hero} sizes="(min-width: 1024px) 40vw, 90vw" priority focus="60% 40%" className="aspect-4/5 w-full rounded-t-[11.5rem] rounded-b-[1.4rem]" />
           </div>

@@ -8,10 +8,10 @@ import { Photo } from './photo';
 /** Title banner for inner pages: breadcrumb, label, serif title, intro, and a wide photo with rounded corners. */
 export function PageHero({ eyebrow, title, accent, intro, image }: PageHeading) {
   return (
-    <section aria-labelledby="page-title" className="bg-cream">
+    <section aria-labelledby="page-title" className="bg-blush-300">
       <Container className="pt-8">
         <nav aria-label="Breadcrumb">
-          <ol className="flex items-center gap-2 text-xs text-cocoa-600">
+          <ol className="flex items-center gap-2 text-xs text-cocoa-700">
             <li>
               <Link href="/" className="hover:text-cocoa-900 hover:underline">
                 Home

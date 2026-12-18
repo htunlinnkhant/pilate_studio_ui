@@ -31,7 +31,7 @@ export function MobileNav({ items }: { items: readonly NavItem[] }) {
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((v) => !v)}
-        className="inline-flex min-h-10 items-center gap-3 rounded-control border border-line bg-paper px-4 text-[0.6875rem] font-semibold tracking-[0.2em] text-cocoa-900 uppercase"
+        className="inline-flex min-h-10 items-center gap-3 rounded-control border border-black/15 bg-paper/70 px-4 text-[0.6875rem] font-semibold tracking-[0.2em] text-cocoa-900 uppercase"
       >
         <span aria-hidden="true" className="flex w-4 flex-col gap-1">
           <span className="h-px bg-current" />
@@ -40,10 +40,10 @@ export function MobileNav({ items }: { items: readonly NavItem[] }) {
         {open ? 'Close' : 'Menu'}
         <span className="sr-only"> navigation</span>
       </button>
-      <nav id={panelId} aria-label="Main" hidden={!open} className="absolute inset-x-0 top-full border-b border-line bg-cream px-gutter pt-2 pb-8 shadow-soft">
+      <nav id={panelId} aria-label="Main" hidden={!open} className="absolute inset-x-0 top-full border-b border-black/10 bg-blush-300 px-gutter pt-2 pb-8 shadow-soft">
         <ul>
           {items.map((item, i) => (
-            <li key={item.href} className="border-b border-line">
+            <li key={item.href} className="border-b border-black/10">
               <NavLink href={item.href} onClick={() => setOpen(false)} className="flex items-baseline gap-4 py-4 font-display text-3xl" activeClassName="italic text-cocoa-500" inactiveClassName="text-cocoa-900">
                 <span aria-hidden="true" className="font-sans text-xs text-cocoa-500 tabular-nums">
                   {String(i + 1).padStart(2, '0')}

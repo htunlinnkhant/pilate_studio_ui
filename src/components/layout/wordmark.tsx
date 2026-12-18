@@ -29,7 +29,7 @@ export function Logo({
     <span
       role="img"
       aria-label={site.name}
-      className={cn('block shrink-0', colorClass ?? (onDark ? 'bg-blush-100' : 'bg-cocoa-900'), className)}
+      className={cn('block shrink-0', colorClass ?? (onDark ? 'bg-blush-300' : 'bg-cocoa-900'), className)}
       style={{
         ...(fluid ? { width: '100%', aspectRatio: `${LOGO_RATIO}` } : { width: Math.round(height * LOGO_RATIO), height }),
         WebkitMaskImage: `url(${LOGO_SRC})`,

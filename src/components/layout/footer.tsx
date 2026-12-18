@@ -39,7 +39,7 @@ export function Footer() {
           </nav>
         </div>
         <div aria-hidden="true" className="pt-12 pb-2">
-          <Logo fluid colorClass="bg-cocoa-700" />
+          <Logo fluid colorClass="bg-blush-300/20" />
         </div>
 
         <div className={'flex flex-col gap-3 py-8 text-blush-200 md:flex-row md:items-center md:justify-between ' + small}>

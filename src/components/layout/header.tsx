@@ -8,7 +8,7 @@ import { Wordmark } from './wordmark';
 /** Sticky header: wordmark, centred page links and a "Studio details" pill (a link to the contact page). */
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-cream/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-black/10 bg-blush-300">
       <Container className="relative flex h-header items-center justify-between lg:grid lg:grid-cols-[1fr_auto_1fr]">
         <Wordmark />
         <nav aria-label="Main" className="hidden lg:block">

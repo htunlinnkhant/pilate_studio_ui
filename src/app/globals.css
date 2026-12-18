@@ -17,15 +17,15 @@
   --color-blush-300: #ffc1c2;
   --color-blush-400: #f59a9d;
 
-  /* Brown: text and accents. 900 is the main text colour; 500 is the italic accent in headings. */
+  /* Text is near-black, like the client's logo on pink. Brown is a small accent (italic heading words, labels). */
   --color-cocoa-300: #c9a9a4;
-  --color-cocoa-500: #9a5f58;
+  --color-cocoa-500: #8c4f48;
   --color-cocoa-600: #7d4a44;
   --color-cocoa-700: #5c362f;
-  --color-cocoa-900: #2c1814;
+  --color-cocoa-900: #151010;
 
-  --color-ink: #2c1814;
-  --color-muted: #6e5853;
+  --color-ink: #151010;
+  --color-muted: #5f4a45;
   --color-line: #f6dddd;
 
   /* Type scale (fluid). Headings use the serif; everything else the sans. */
